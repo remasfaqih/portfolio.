@@ -386,3 +386,12 @@ a:hover {
     }
 
 }
+/* MOVE LANGUAGE BUTTON DOWN ON MOBILE */
+
+@media screen and (max-width: 768px) {
+
+    #langBtn {
+        top: 115px !important;
+    }
+
+}
